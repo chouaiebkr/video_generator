@@ -1,0 +1,23 @@
+{
+    "Math": {
+        "intro": "Lyom bash nahkilkom aala...",
+        "examples": [
+            "Calculating the cost of buying dates from the souk.",
+            "Counting olive trees in a field."
+        ]
+    },
+    "History": {
+        "intro": "Fi tarikh tounes lkhadhra...",
+        "examples": [
+            "Hannibal crossing the Alps.",
+            "The story of Carthage."
+        ]
+    },
+    "Science": {
+        "intro": "Aalam ltabiiaa fih barcha ajaaeb...",
+        "examples": [
+            "The ecosystem of Ichkeul National Park.",
+            "Solar energy in the Tunisian Sahara."
+        ]
+    }
+}

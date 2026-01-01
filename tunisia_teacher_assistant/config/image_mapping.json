@@ -1,0 +1,18 @@
+{
+    "olive_tree": [
+        "assets/images/olive_tree.jpg",
+        "https://example.com/olive_tree.jpg"
+    ],
+    "tunisian_flag": [
+        "assets/images/tunisian_flag.jpg",
+        "https://example.com/tunisian_flag.jpg"
+    ],
+    "carthage_ruins": [
+        "assets/images/carthage.jpg",
+        "https://example.com/carthage.jpg"
+    ],
+    "classroom": [
+        "assets/images/classroom_tunisia.jpg",
+        "https://example.com/classroom.jpg"
+    ]
+}
